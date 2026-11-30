@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 155" width="100%" height="155" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGoldBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#451a03" />
+      <stop offset="25%" stop-color="#78350f" />
+      <stop offset="50%" stop-color="#b45309" />
+      <stop offset="75%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+
+    <linearGradient id="waveGoldMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="30%" stop-color="#d97706" />
+      <stop offset="55%" stop-color="#fbbf24" />
+      <stop offset="80%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+
+    <linearGradient id="waveGoldFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400e" />
+      <stop offset="25%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#fde68a" />
+      <stop offset="75%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#92400e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Animated Back Wave -->
+  <path fill="url(#waveGoldBack)" opacity="0.55">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="
+        M0,45 C300,110 650,0 1200,50 L1200,155 L0,155 Z;
+        M0,60 C320,5 700,105 1200,35 L1200,155 L0,155 Z;
+        M0,45 C300,110 650,0 1200,50 L1200,155 L0,155 Z" />
+  </path>
+
+  <!-- Animated Middle Wave -->
+  <path fill="url(#waveGoldMid)" opacity="0.72">
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+      values="
+        M0,65 C350,5 750,115 1200,40 L1200,155 L0,155 Z;
+        M0,40 C380,105 720,10 1200,68 L1200,155 L0,155 Z;
+        M0,65 C350,5 750,115 1200,40 L1200,155 L0,155 Z" />
+  </path>
+
+  <!-- Animated Front Shimmering 24K Gold Wave -->
+  <path fill="url(#waveGoldFront)" opacity="0.9">
+    <animate attributeName="d" dur="4.5s" repeatCount="indefinite"
+      values="
+        M0,82 C280,125 780,25 1200,78 L1200,155 L0,155 Z;
+        M0,72 C360,30 760,125 1200,65 L1200,155 L0,155 Z;
+        M0,82 C280,125 780,25 1200,78 L1200,155 L0,155 Z" />
+  </path>
+</svg>

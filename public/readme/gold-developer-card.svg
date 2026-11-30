@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" width="100%" height="265">
+  <defs>
+    <!-- Luxury Obsidian & Royal Gold Background -->
+    <linearGradient id="devBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="40%" stop-color="#171209" />
+      <stop offset="80%" stop-color="#261907" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+
+    <!-- Animated Shimmering Gold Gradient for Developer Name -->
+    <linearGradient id="nameGold" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="25%" stop-color="#fde68a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="75%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#d97706" />
+      <animate attributeName="x1" values="-100%;0%" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;200%" dur="3.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Border Gold Gradient -->
+    <linearGradient id="devBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="30%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#fde68a" />
+      <stop offset="70%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+
+    <radialGradient id="avatarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#78350f" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="4" y="4" width="992" height="257" rx="22" fill="url(#devBg)" stroke="url(#devBorder)" stroke-width="2.5" />
+  <rect x="14" y="14" width="972" height="237" rx="16" fill="none" stroke="#f59e0b" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 6" />
+
+  <!-- Corner Gold Accents -->
+  <path d="M 24 46 L 24 24 L 46 24" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 976 46 L 976 24 L 954 24" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 24 219 L 24 241 L 46 241" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 976 219 L 976 241 L 954 241" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Floating Gold Sparkles -->
+  <circle cx="880" cy="48" r="2.2" fill="#fde68a">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="930" cy="110" r="1.8" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="840" cy="205" r="2" fill="#fde68a">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Left Avatar Emblem with Animated Rotating Gold Ring -->
+  <g transform="translate(145, 132)">
+    <circle cx="0" cy="0" r="88" fill="url(#avatarGlow)">
+      <animate attributeName="r" values="80;95;80" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Rotating Dashed Gold Ring -->
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="14 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Counter-Rotating Inner Ring -->
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="8 10">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="10s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Core Emblem Circle -->
+    <circle cx="0" cy="0" r="49" fill="#171108" stroke="#fde68a" stroke-width="2" />
+    <text x="0" y="-4" text-anchor="middle" fill="url(#nameGold)" font-family="'Cinzel', Georgia, serif" font-size="28" font-weight="900">JM</text>
+    <text x="0" y="20" text-anchor="middle" fill="#fbbf24" font-family="'Consolas', monospace" font-size="11" font-weight="700">&lt;/&gt; DEV</text>
+  </g>
+
+  <!-- Right Side Developer Details -->
+  <g transform="translate(265, 50)">
+    <!-- Top Status Badge -->
+    <rect x="0" y="0" width="245" height="26" rx="13" fill="#1e1508" stroke="#d97706" stroke-width="1.2" />
+    <circle cx="16" cy="13" r="4.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="30" y="17" fill="#fde68a" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5">
+      CREATOR &amp; LEAD ARCHITECT
+    </text>
+
+    <!-- Developer Name -->
+    <text x="0" y="68" fill="url(#nameGold)" font-family="'Segoe UI', Roboto, Helvetica, sans-serif" font-size="36" font-weight="900" letter-spacing="1.5">
+      Jegathis M
+    </text>
+
+    <!-- Role -->
+    <text x="0" y="98" fill="#f8fafc" font-family="'Segoe UI', Roboto, Helvetica, sans-serif" font-size="17.5" font-weight="700" letter-spacing="0.6">
+      💻 Full Stack Developer And Software Developer
+    </text>
+
+    <!-- GitHub Profile Handle Box -->
+    <g transform="translate(0, 116)">
+      <rect x="0" y="0" width="465" height="34" rx="8" fill="#120e07" stroke="#b45309" stroke-width="1.2" />
+      <text x="14" y="22" fill="#fbbf24" font-family="'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="700">
+        🔗 Profile: J-egathis (Jegathis M)  •  github.com/J-egathis
+      </text>
+    </g>
+
+    <!-- Tech & Domain Pills -->
+    <g transform="translate(0, 164)">
+      <rect x="0" y="0" width="132" height="26" rx="6" fill="#271907" stroke="#d97706" stroke-width="1" />
+      <text x="66" y="17" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">⚡ Full Stack ERP</text>
+
+      <rect x="144" y="0" width="138" height="26" rx="6" fill="#271907" stroke="#d97706" stroke-width="1" />
+      <text x="213" y="17" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">🛠️ Node.js &amp; MySQL</text>
+
+      <rect x="294" y="0" width="142" height="26" rx="6" fill="#271907" stroke="#d97706" stroke-width="1" />
+      <text x="365" y="17" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">🎨 Modern UI / UX</text>
+
+      <rect x="448" y="0" width="156" height="26" rx="6" fill="#271907" stroke="#d97706" stroke-width="1" />
+      <text x="526" y="17" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">🚀 Software Systems</text>
+    </g>
+  </g>
+</svg>

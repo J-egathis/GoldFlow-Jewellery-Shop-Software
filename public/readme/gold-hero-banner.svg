@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340">
+  <defs>
+    <!-- Luxury Obsidian to Deep Gold Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="35%" stop-color="#141008" />
+      <stop offset="65%" stop-color="#231606" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+
+    <!-- Animated Metallic 24K Gold Text Gradient -->
+    <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#b45309" />
+      <stop offset="20%" stop-color="#fbbf24" />
+      <stop offset="35%" stop-color="#fef3c7" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="70%" stop-color="#fbbf24" />
+      <stop offset="85%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#b45309" />
+      <animate attributeName="x1" values="-100%;0%" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;200%" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Border Gold Gradient -->
+    <linearGradient id="borderGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="25%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#fde68a" />
+      <stop offset="75%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+
+    <!-- Radial Golden Aura -->
+    <radialGradient id="goldAura" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#b45309" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Main Card Container -->
+  <rect x="4" y="4" width="1192" height="332" rx="22" fill="url(#bgGrad)" stroke="url(#borderGold)" stroke-width="2.5" />
+  <rect x="14" y="14" width="1172" height="312" rx="16" fill="none" stroke="#f59e0b" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="8 6" />
+
+  <!-- Ambient Golden Glow -->
+  <ellipse cx="600" cy="155" rx="520" ry="150" fill="url(#goldAura)">
+    <animate attributeName="rx" values="490;550;490" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="5s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Corner Ornaments -->
+  <path d="M 26 52 L 26 26 L 52 26" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 1174 52 L 1174 26 L 1148 26" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 26 288 L 26 314 L 52 314" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 1174 288 L 1174 314 L 1148 314" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Floating 24K Sparkle Particles -->
+  <g fill="#fde68a">
+    <circle cx="140" cy="85" r="2.2">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="85;72;85" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="260" cy="230" r="1.8">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="230;215;230" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="75" r="2.5">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="75;62;75" dur="2.9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1050" cy="220" r="2">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="220;205;220" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="420" cy="60" r="1.6">
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="790" cy="65" r="1.8">
+      <animate attributeName="opacity" values="0.95;0.2;0.95" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(600, 54)">
+    <rect x="-175" y="-17" width="350" height="34" rx="17" fill="#1c1408" stroke="#f59e0b" stroke-width="1.3" />
+    <circle cx="-148" cy="0" r="4.5" fill="#fbbf24">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="8" y="5" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.5">
+      ✦ 24K LUXURY JEWELLERY ERP &amp; POS ✦
+    </text>
+  </g>
+
+  <!-- Main Shimmering Title -->
+  <text x="600" y="142" text-anchor="middle" fill="url(#goldShimmer)" filter="url(#glow)" font-family="'Cinzel', 'Georgia', 'Times New Roman', serif" font-size="58" font-weight="900" letter-spacing="5">
+    👑 GOLDFLOW
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="185" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">
+    JEWELLERY SHOP MANAGEMENT SOFTWARE
+  </text>
+
+  <!-- Animated Golden Workflow Steps Bar -->
+  <g transform="translate(600, 232)">
+    <rect x="-340" y="-20" width="680" height="40" rx="20" fill="#161109" stroke="#b45309" stroke-width="1.2" />
+    <text x="0" y="6" text-anchor="middle" fill="#fbbf24" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="2">
+      ⚖️ WEIGH   •   📱 QR SCAN   •   🧾 GST BILL   •   👑 LIVE APPROVE   •   💵 CASHIER
+    </text>
+  </g>
+
+  <!-- Bottom Live Gold Ticker Strip -->
+  <g transform="translate(600, 292)">
+    <rect x="-470" y="-17" width="940" height="32" rx="8" fill="#0f172a" fill-opacity="0.85" stroke="#78350f" stroke-width="1" />
+    <circle cx="-445" cy="-1" r="5" fill="#10b981">
+      <animate attributeName="r" values="3.5;6;3.5" dur="1.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="10" y="4" text-anchor="middle" fill="#e2e8f0" font-family="'Consolas', 'Courier New', monospace" font-size="12.5" font-weight="600" letter-spacing="1">
+      LIVE RATE ENGINE:  24K GOLD  |  22K HALLMARK (916)  |  18K GOLD  |  SILVER 999  |  20 MYSQL TABLES  |  SOCKET.IO REAL-TIME
+    </text>
+  </g>
+</svg>
